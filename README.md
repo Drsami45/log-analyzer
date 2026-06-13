@@ -4,14 +4,14 @@ An enterprise-grade, web-based centralized log analytics engine built using **Fa
 
 ---
 
-## 🚀 Live Deployment & Infrastructure
-* **Public Web URL:** [Insert your live Railway URL here, e.g., https://secure-log-analyzer.up.railway.app]
+##  Live Deployment & Infrastructure
+* **Public Web URL:** https://log-analyzer-production.up.railway.app/docs 
 * **Hosting Provider:** Hosted continuously on **Railway** via automated branch tracking pipelines.
 * **Database Management:** Built utilizing a highly resilient serverless cloud database instance on **Neon DB**.
 
 ---
 
-## 🏗️ Core Application Architecture
+##  Core Application Architecture
 
 The system replaces standard sequential file iterations with an asynchronous, distributed "divide and conquer" computation logic pattern:
 
@@ -25,7 +25,7 @@ The system replaces standard sequential file iterations with an asynchronous, di
 
 ---
 
-## 🔒 Security & Secrets Management
+##  Security & Secrets Management
 
 Security architecture is deeply integrated from the ground up:
 * **Identity & Access Management (IAM):** The metrics control dashboard and system log uploads are restricted via integrated **HTTP Basic Access Control**. Access keys are validated at the container runtime level.
@@ -34,7 +34,7 @@ Security architecture is deeply integrated from the ground up:
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 ```text
 secure-log-analyzer/
 ├── app/
